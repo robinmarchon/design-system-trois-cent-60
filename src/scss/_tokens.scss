@@ -23,8 +23,13 @@ $desktop: 1200px;
   --font-size-h4: 1.5rem;
   --font-size-h5: 1.25rem;
   --font-size-body: 1rem;
+  --font-size-button-large: 1.125rem;
+  --font-size-button-small: 0.75rem;
+  --font-size-tag: 0.75rem;
 
   --container-padding: 1.25rem;
+  --padding-pill: 0.125rem 0.5rem;
+  --padding-pill-large: 0.4375rem 1.25rem;
 
   @media (min-width: $desktop) {
     --font-size-h1: 5.5rem;
@@ -33,7 +38,10 @@ $desktop: 1200px;
     --font-size-h4: 2rem;
     --font-size-h5: 1.5rem;
     --font-size-body: 1.25rem;
+    --font-size-button-large: 1.5rem;
+    --font-size-button-small: 1rem;
 
     --container-padding: 3.125rem;
+    --padding-pill: 0.3125rem 0.625rem;
   }
 }
