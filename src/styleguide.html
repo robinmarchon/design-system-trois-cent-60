@@ -1,14 +1,8 @@
-<!DOCTYPE html>
-<html lang="fr">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Styleguide — trois cent 60</title>
+<extends src="components/base-layout.html" locals='{"title": "Styleguide — trois cent 60", "description": "Les composants du design system de trois cent 60."}'>
+  <block name="meta">
     <meta name="robots" content="noindex" />
-    <link rel="stylesheet" href="https://use.typekit.net/bto1gnp.css" />
-    <link rel="stylesheet" href="scss/main.scss" />
-  </head>
-  <body>
+  </block>
+  <block name="content">
     <main class="container">
       <h1>Styleguide</h1>
 
@@ -22,21 +16,46 @@
       <p>Body — Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
 
       <h2>Button</h2>
-      <a class="button" href="#">Tout voir</a>
-      <a class="button button--large" href="#">Tout voir</a>
-      <div style="background: var(--color-red); color: var(--color-white); padding: 1rem">
-        <a class="button" href="#">Lire l'article</a>
-        <a class="button button--large button--solid" href="#">En savoir plus</a>
+      <a class="btn btn-secondary" href="#">Tout voir</a>
+      <a class="btn btn-secondary btn-large" href="#">Tout voir</a>
+      <div class="styleguide-dark">
+        <a class="btn btn-secondary" href="#">Lire l’article</a>
+        <a class="btn btn-primary btn-large" href="#">En savoir plus</a>
       </div>
 
       <h2>Tag</h2>
-      <a class="tag tag--solid" href="#">Actualités</a>
-      <a class="tag" href="#">Musique</a>
-      <a class="tag" href="#">Culture</a>
+      <fieldset class="tags">
+        <legend class="visually-hidden">Catégories</legend>
+        <input class="visually-hidden" type="checkbox" name="category" id="tag-actualites" value="Actualités" checked />
+        <label class="tag" for="tag-actualites">Actualités</label>
+        <input class="visually-hidden" type="checkbox" name="category" id="tag-musique" value="Musique" />
+        <label class="tag" for="tag-musique">Musique</label>
+        <input class="visually-hidden" type="checkbox" name="category" id="tag-culture" value="Culture" />
+        <label class="tag" for="tag-culture">Culture</label>
+      </fieldset>
 
       <h2>Divider</h2>
       <hr class="divider" />
-      <hr class="divider divider--small" />
+      <hr class="divider divider-small" />
+
+      <h2>ArticleCard</h2>
+      <div class="grid">
+        <a class="card" href="#">
+          <img class="card-image" src="assets/images/kodai.jpg?as=webp&width=800" width="800" height="600" alt="Portrait de Kodai, souriante, une étole à motifs sur les épaules" loading="lazy" />
+          <h3 class="card-title">Kodai, la relève du textile</h3>
+          <p class="card-text">Rencontre avec une créatrice qui réinvente les motifs traditionnels.</p>
+        </a>
+        <a class="card card-reduced" href="#">
+          <img class="card-image" src="assets/images/europa-clipper.jpg?as=webp&width=800" width="800" height="509" alt="La sonde Europa Clipper dans une salle blanche, à côté de sa coiffe" loading="lazy" />
+          <h3 class="card-title">Europa Clipper prête au départ</h3>
+          <p class="card-text">La sonde de la NASA s’envole vers une lune de Jupiter.</p>
+        </a>
+        <a class="card card-media" href="#">
+          <img class="card-image" src="assets/images/marche-nature.jpg?as=webp&width=600" width="600" height="899" alt="Une mère et sa fille marchent main dans la main sur un sentier forestier traversé de rayons de soleil" loading="lazy" />
+          <h3 class="card-title">Vidéo : marcher en forêt</h3>
+          <p class="card-text">Les bienfaits d’une balade dans la nature.</p>
+        </a>
+      </div>
     </main>
-  </body>
-</html>
+  </block>
+</extends>

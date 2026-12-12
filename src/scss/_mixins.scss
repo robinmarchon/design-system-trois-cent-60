@@ -1,0 +1,11 @@
+@mixin pill {
+  display: inline-block;
+  padding: var(--padding-pill);
+  border-radius: 999px;
+  font-size: var(--font-size-button-small);
+  font-weight: var(--font-weight-light);
+  line-height: 1.2;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color 0.2s, color 0.2s;
+}

@@ -1,0 +1,32 @@
+@use "../tokens" as *;
+
+@layer components {
+  .newsletter-banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 4.5rem;
+    border-block: 1px solid currentColor;
+    font-size: var(--font-size-h5);
+    font-weight: var(--font-weight-light);
+    text-decoration: none;
+    text-transform: uppercase;
+
+    & + & {
+      border-top: 0;
+    }
+
+    @media (min-width: $desktop) {
+      min-height: 6.25rem;
+    }
+  }
+
+  .icon-arrow-right {
+    width: 2.3125rem;
+    transition: transform 0.2s;
+
+    .newsletter-banner:hover & {
+      transform: translateX(0.5rem);
+    }
+  }
+}

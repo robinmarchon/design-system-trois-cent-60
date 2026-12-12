@@ -1,27 +1,7 @@
-<!DOCTYPE html>
-<html>
-  <head>
-	  <meta charset="UTF-8" />
-    <title>eikon parcel starter</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="https://use.typekit.net/bto1gnp.css" />
-    <link rel="stylesheet" href="scss/main.scss" />
-
-      <!-- Balises Open Graph -->
-  <meta property="og:title" content="trois cent 60" />
-  <meta
-    property="og:description"
-    content="Apprenez comment optimiser les métadonnées pour un meilleur SEO."
-  />
-  <meta
-    property="og:image"
-    content="https://www.example.com/images/og-image.jpg"
-  />
-
-  </head>
-  <body>
-    <h1>Hello world</h1>
-
-    <script src="js/main.js" type="module"></script>
-  </body>
-</html>
+<extends src="components/base-layout.html" locals='{"title": "trois cent 60", "description": "trois cent 60, média digital indépendant : actualité, culture, art visuel et musique, en Suisse et dans le monde."}'>
+  <block name="content">
+    <main class="container">
+      <h1>trois cent 60</h1>
+    </main>
+  </block>
+</extends>

@@ -1,41 +1,29 @@
-.button,
-.tag {
-  display: inline-block;
-  padding: var(--padding-pill);
-  border: 0.5px solid currentColor;
-  border-radius: 999px;
-  font-size: var(--font-size-button-small);
-  font-weight: var(--font-weight-light);
-  line-height: 1.2;
-  text-transform: uppercase;
-  text-decoration: none;
-  transition: background-color 0.2s, color 0.2s;
+@use "../mixins" as *;
 
-  &:hover {
-    background-color: var(--color-text);
-    border-color: var(--color-text);
-    color: var(--color-text-inverse);
+@layer components {
+  .btn {
+    @include pill;
+    border: 0.5px solid transparent;
+
+    &:hover {
+      background-color: var(--color-text);
+      border-color: var(--color-text);
+      color: var(--color-text-inverse);
+    }
   }
-}
 
-.button--large {
-  padding: var(--padding-pill-large);
-  font-size: var(--font-size-button-large);
-}
+  .btn-primary {
+    background-color: var(--color-background);
+    border-color: var(--color-background);
+    color: var(--color-text);
+  }
 
-.button--solid {
-  background-color: var(--color-background);
-  border-color: var(--color-background);
-  color: var(--color-text);
-}
+  .btn-secondary {
+    border-color: currentColor;
+  }
 
-.tag {
-  border-width: 1px;
-  font-size: var(--font-size-tag);
-}
-
-.tag--solid {
-  background-color: var(--color-text);
-  border-color: var(--color-text);
-  color: var(--color-text-inverse);
+  .btn-large {
+    padding: var(--padding-pill-large);
+    font-size: var(--font-size-button-large);
+  }
 }

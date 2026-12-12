@@ -1,5 +1,204 @@
-.container {
-  max-width: 90rem;
-  margin-inline: auto;
-  padding-inline: var(--container-padding);
+@use "tokens" as *;
+
+@layer layout {
+  .container {
+    max-width: 90rem;
+    margin-inline: auto;
+    padding-inline: var(--container-padding);
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+    align-items: start;
+    gap: 1.25rem;
+  }
+
+  .header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    height: var(--header-height);
+    background-color: var(--color-background);
+    border-bottom: 1px solid var(--color-border-subtle);
+  }
+
+  .header-bar {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+    background-color: var(--color-background);
+  }
+
+  .header-logo svg {
+    width: 6.625rem;
+
+    @media (min-width: $desktop) {
+      width: 11rem;
+    }
+  }
+
+  .burger {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+    border: 0;
+    background: none;
+    color: var(--color-brand);
+    font-family: inherit;
+    font-size: var(--font-size-body);
+    font-weight: var(--font-weight-semibold);
+    text-transform: uppercase;
+    cursor: pointer;
+
+    svg {
+      width: 2.3125rem;
+
+      @media (min-width: $desktop) {
+        width: 3.3125rem;
+      }
+    }
+
+    .icon-menu-close,
+    &.is-active .icon-menu-open {
+      display: none;
+    }
+
+    &.is-active .icon-menu-close {
+      display: block;
+    }
+  }
+
+  .menu {
+    position: fixed;
+    top: var(--header-height);
+    right: 0;
+    bottom: 0;
+    left: 0;
+    overflow-y: auto;
+    background-color: var(--color-background);
+    transform: translateY(-100%);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: transform 0.3s ease, opacity 0.3s ease, visibility 0.3s;
+
+    &.is-active {
+      transform: translateY(0);
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      transition: none;
+    }
+  }
+
+  .menu-list {
+    max-width: 69.625rem;
+    margin-inline: auto;
+    padding: 1.375rem var(--container-padding);
+
+    @media (min-width: $desktop) {
+      padding-top: 3rem;
+    }
+  }
+
+  .menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.625rem;
+    margin-top: -1px;
+    padding: 0.625rem 1.25rem;
+    border-block: 1px solid var(--color-border);
+    color: var(--color-brand);
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: background-color 0.2s, color 0.2s;
+
+    &:hover {
+      background-color: var(--color-brand);
+      color: var(--color-text-inverse);
+    }
+
+    @media (min-width: $desktop) {
+      padding-block: 0;
+    }
+  }
+
+  .menu-title {
+    font-size: var(--font-size-menu);
+    font-weight: var(--font-weight-semibold);
+    line-height: 1.05;
+  }
+
+  .menu-info {
+    font-size: var(--font-size-caption);
+    white-space: nowrap;
+  }
+
+  .footer {
+    background-color: var(--color-brand);
+    color: var(--color-text-inverse);
+  }
+
+  .footer-inner {
+    display: grid;
+    gap: 2.5rem;
+    padding-block: 2.5rem;
+
+    @media (min-width: $desktop) {
+      grid-template-columns: 1fr 29.3125rem;
+      align-items: center;
+      column-gap: 6rem;
+      padding-block: 3.125rem;
+    }
+  }
+
+  .footer-logo {
+    width: 15.3125rem;
+
+    @media (min-width: $desktop) {
+      grid-column: 1 / -1;
+      width: 27.8125rem;
+      margin-bottom: 3.75rem;
+    }
+  }
+
+  .footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem 2rem;
+
+    @media (min-width: $desktop) {
+      gap: 6rem;
+    }
+  }
+
+  .footer-title {
+    margin-bottom: 0.625rem;
+    font-size: var(--font-size-h5);
+    font-weight: var(--font-weight-light);
+    text-transform: uppercase;
+  }
+
+  .footer-list {
+    display: grid;
+    gap: 0.625rem;
+    font-size: var(--font-size-label);
+    text-transform: uppercase;
+
+    a {
+      text-decoration: none;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
 }
