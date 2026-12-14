@@ -7,6 +7,10 @@
     <meta name="description" content="{{ description }}" />
     <meta property="og:title" content="{{ title }}" />
     <meta property="og:description" content="{{ description }}" />
+    <meta property="og:image" content="https://robin-marchon.at-eikon.ch/design-system/og-image.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" sizes="32x32" href="assets/images/favicon-32.png" />
+    <link rel="icon" sizes="16x16" href="assets/images/favicon-16.png" />
     <block name="meta"></block>
     <link rel="stylesheet" href="https://use.typekit.net/bto1gnp.css" />
     <link rel="stylesheet" href="scss/main.scss" />
@@ -17,11 +21,23 @@
         <a class="header-logo" href="index.html">
           <icon src="assets/icons/logo.svg" role="img"></icon>
         </a>
-        <button type="button" class="burger" aria-expanded="false" aria-controls="main-menu" aria-label="Ouvrir le menu">
-          Menu
-          <icon src="assets/icons/menu-open.svg" class="icon-menu-open"></icon>
-          <icon src="assets/icons/menu-close.svg" class="icon-menu-close"></icon>
-        </button>
+        <div class="header-actions">
+          <button type="button" class="search-toggle" aria-expanded="false" aria-controls="search" aria-label="Ouvrir la recherche">
+            <icon src="assets/icons/search.svg" class="icon-open"></icon>
+            <icon src="assets/icons/close.svg" class="icon-close"></icon>
+          </button>
+          <button type="button" class="burger" aria-expanded="false" aria-controls="main-menu" aria-label="Ouvrir le menu">
+            Menu
+            <icon src="assets/icons/burger.svg"></icon>
+          </button>
+        </div>
+      </div>
+      <div class="search" id="search">
+        <form class="container search-form" action="#">
+          <label class="visually-hidden" for="search-input">Rechercher un article</label>
+          <input class="search-input" type="search" id="search-input" name="q" placeholder="Rechercher un article" />
+          <button type="submit" class="search-submit" aria-label="Lancer la recherche"><icon src="assets/icons/arrow-right.svg" class="icon-arrow-right"></icon></button>
+        </form>
       </div>
       <nav class="menu" id="main-menu" aria-label="Menu principal">
         <ul class="menu-list" role="list">

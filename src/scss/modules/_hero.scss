@@ -1,0 +1,88 @@
+@use "../tokens" as *;
+
+@layer components {
+  .hero {
+    position: relative;
+    max-width: 90rem;
+    margin: 2.8125rem auto 0;
+    padding: 0 var(--container-padding);
+  }
+
+  .hero-slider {
+    display: flex;
+    overflow: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+  }
+
+  .hero-slide {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 1.25rem;
+    width: 100%;
+    min-height: 37.75rem;
+    flex-shrink: 0;
+    padding: 0 12%;
+    overflow: hidden;
+    color: var(--color-text-inverse);
+    text-decoration: none;
+    scroll-snap-align: start;
+
+    @media (min-width: $desktop) {
+      min-height: 48.4375rem;
+    }
+  }
+
+  .hero-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(1) brightness(0.45) blur(6px);
+    transform: scale(1.05);
+  }
+
+  .hero-title {
+    max-width: 40rem;
+    line-height: 1.2;
+  }
+
+  .hero-text {
+    max-width: 33.5rem;
+    margin-bottom: 0.625rem;
+  }
+
+  .hero-arrow {
+    position: absolute;
+    top: 50%;
+    padding: 0.5rem;
+    border: 0;
+    background: none;
+    color: var(--color-text-inverse);
+    cursor: pointer;
+    transform: translateY(-50%);
+
+    svg {
+      width: 1.25rem;
+    }
+  }
+
+  .hero-arrow-prev {
+    left: var(--container-padding);
+
+    svg {
+      transform: scaleX(-1);
+    }
+  }
+
+  .hero-arrow-next {
+    right: var(--container-padding);
+  }
+}

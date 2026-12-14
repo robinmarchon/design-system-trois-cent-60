@@ -39,23 +39,11 @@
       <hr class="divider divider-small" />
 
       <h2>ArticleCard</h2>
-      <div class="grid">
-        <a class="card" href="#">
-          <img class="card-image" src="assets/images/kodai.jpg?as=webp&width=800" width="800" height="600" alt="Portrait de Kodai, souriante, une étole à motifs sur les épaules" loading="lazy" />
-          <h3 class="card-title">Kodai, la relève du textile</h3>
-          <p class="card-text">Rencontre avec une créatrice qui réinvente les motifs traditionnels.</p>
-        </a>
-        <a class="card card-reduced" href="#">
-          <img class="card-image" src="assets/images/europa-clipper.jpg?as=webp&width=800" width="800" height="509" alt="La sonde Europa Clipper dans une salle blanche, à côté de sa coiffe" loading="lazy" />
-          <h3 class="card-title">Europa Clipper prête au départ</h3>
-          <p class="card-text">La sonde de la NASA s’envole vers une lune de Jupiter.</p>
-        </a>
-        <a class="card card-media" href="#">
-          <img class="card-image" src="assets/images/marche-nature.jpg?as=webp&width=600" width="600" height="899" alt="Une mère et sa fille marchent main dans la main sur un sentier forestier traversé de rayons de soleil" loading="lazy" />
-          <h3 class="card-title">Vidéo : marcher en forêt</h3>
-          <p class="card-text">Les bienfaits d’une balade dans la nature.</p>
-        </a>
-      </div>
+      <ul class="grid" role="list">
+        <li><include src="components/card.html" locals='{"variant": "", "image": "kodai.jpg?as=webp&width=600", "width": "600", "height": "450", "alt": "Portrait de Kodai, souriante, une étole à motifs sur les épaules", "title": "Kodai, la relève du textile", "text": "Rencontre avec une créatrice qui réinvente les motifs traditionnels."}'></include></li>
+        <li><include src="components/card.html" locals='{"variant": "card-reduced", "image": "europa-clipper.jpg?as=webp&width=600", "width": "600", "height": "382", "alt": "La sonde Europa Clipper dans une salle blanche, à côté de sa coiffe", "title": "Europa Clipper prête au départ", "text": "La sonde de la NASA s’envole vers une lune de Jupiter."}'></include></li>
+        <li><include src="components/card.html" locals='{"variant": "card-media", "image": "marche-nature.jpg?as=webp&width=600", "width": "600", "height": "899", "alt": "Une mère et sa fille marchent main dans la main sur un sentier forestier traversé de rayons de soleil", "title": "Vidéo : marcher en forêt", "text": "Les bienfaits d’une balade dans la nature."}'></include></li>
+      </ul>
     </main>
   </block>
 </extends>

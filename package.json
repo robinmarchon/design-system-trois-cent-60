@@ -6,7 +6,7 @@
     "clean:output": "rimraf dist",
     "clean:cache": "rimraf .parcel-cache",
     "dev": "npm run clean:cache && parcel src/*.html",
-    "build": "npm run clean:output && parcel build src/*.html --public-url '.' --no-cache"
+    "build": "npm run clean:output && parcel build src/*.html --public-url '.' --no-cache && cp src/assets/images/og-image.jpg dist/og-image.jpg"
   },
   "repository": {
     "type": "git",

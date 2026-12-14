@@ -19,6 +19,7 @@
     aspect-ratio: 16 / 9;
     object-fit: cover;
     object-position: top;
+    filter: grayscale(1);
   }
 
   .card-reduced .card-image {
@@ -29,10 +30,18 @@
     aspect-ratio: 3 / 5;
   }
 
+  .card-media .card-title,
+  .card-media .card-text {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+
   .card-title {
     font-size: var(--font-size-body);
     line-height: 1.25;
     color: var(--color-brand);
+    text-transform: none;
 
     .card:hover & {
       color: inherit;
