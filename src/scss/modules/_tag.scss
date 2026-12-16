@@ -11,11 +11,22 @@
     border: 1px solid var(--color-brand);
     border-radius: 0.25rem;
     color: var(--color-brand);
-    font-size: var(--font-size-small);
+    font-size: var(--font-size-label);
+    font-weight: var(--font-weight-light);
     line-height: 1.2;
+    text-transform: uppercase;
     text-decoration: none;
   }
 
+  input[type="checkbox"] {
+    display: none;
+  }
+
+  input[type="checkbox"] + .tag {
+    cursor: pointer;
+  }
+
+  input[type="checkbox"]:checked + .tag,
   .tag-solid {
     background-color: var(--color-brand);
     color: var(--color-text-inverse);

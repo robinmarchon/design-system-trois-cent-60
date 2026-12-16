@@ -1,0 +1,26 @@
+@layer components {
+  .breadcrumb ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    font-size: var(--font-size-small);
+  }
+
+  .breadcrumb li {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .breadcrumb a {
+    color: var(--color-brand);
+
+    &:hover {
+      text-decoration: none;
+    }
+  }
+
+  .breadcrumb svg {
+    width: 0.375rem;
+  }
+}

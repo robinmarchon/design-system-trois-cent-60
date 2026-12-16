@@ -2,15 +2,26 @@
   <block name="content">
     <main class="container">
       <div class="page-header">
-        <a class="page-header-back" href="index.html" aria-label="Retour à l’accueil"><icon src="assets/icons/arrow-right.svg"></icon></a>
-        <ul class="tag-list">
-          <li><a class="tag tag-solid" href="#">Actualités</a></li>
-          <li><a class="tag" href="#">Dans le monde</a></li>
-          <li><a class="tag" href="#">Art visuel</a></li>
-          <li><a class="tag" href="#">Musique</a></li>
-          <li><a class="tag" href="#">Culture</a></li>
-          <li><a class="tag" href="#">Suisse</a></li>
-        </ul>
+        <nav class="breadcrumb" aria-label="Fil d’Ariane">
+          <ul>
+            <li><a href="index.html">Accueil</a><icon src="assets/icons/chevron-right.svg"></icon></li>
+            <li>Actualités</li>
+          </ul>
+        </nav>
+        <form class="tag-list">
+          <input type="checkbox" id="actualites" checked />
+          <label for="actualites" class="tag">Actualités</label>
+          <input type="checkbox" id="monde" />
+          <label for="monde" class="tag">Dans le monde</label>
+          <input type="checkbox" id="art-visuel" />
+          <label for="art-visuel" class="tag">Art visuel</label>
+          <input type="checkbox" id="musique" />
+          <label for="musique" class="tag">Musique</label>
+          <input type="checkbox" id="culture" />
+          <label for="culture" class="tag">Culture</label>
+          <input type="checkbox" id="suisse" />
+          <label for="suisse" class="tag">Suisse</label>
+        </form>
         <h1 class="page-header-title">Actualités</h1>
       </div>
 

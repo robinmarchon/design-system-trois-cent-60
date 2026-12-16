@@ -1,4 +1,4 @@
-@layer reset, base, layout, components, utilities;
+@layer reset, base, components, utilities;
 
 @import "tokens";
 @import "base";
@@ -6,9 +6,10 @@
 @import "modules/button";
 @import "modules/tag";
 @import "modules/divider";
+@import "modules/breadcrumb";
 @import "modules/card";
 @import "modules/newsletter-banner";
 @import "modules/hero";
 @import "modules/page-header";
-@import "modules/styleguide";
+@import "modules/article";
 @import "utilities";

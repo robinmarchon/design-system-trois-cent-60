@@ -1,9 +1,7 @@
 @layer components {
   .hero {
     position: relative;
-    max-width: 90rem;
-    margin: 3rem auto 0;
-    padding: 0 var(--padding-container);
+    margin-top: 3rem;
   }
 
   .hero-slider {

@@ -1,0 +1,97 @@
+<extends src="components/base-layout.html" locals='{"title": "Les Urbaines fêtent leur 30 ans — trois cent 60", "description": "Du 4 au 6 décembre 2026, le festival Les Urbaines célèbre sa 30e édition à Lausanne, Renens et Chavannes, en entrée libre."}'>
+  <block name="content">
+    <main class="container">
+      <article>
+        <div class="article-header">
+          <nav class="breadcrumb" aria-label="Fil d’Ariane">
+            <ul>
+              <li><a href="index.html">Accueil</a><icon src="assets/icons/chevron-right.svg"></icon></li>
+              <li class="breadcrumb-actualites hide"><a href="actualites.html">Actualités</a><icon src="assets/icons/chevron-right.svg"></icon></li>
+              <li>Les Urbaines fêtent leur 30 ans</li>
+            </ul>
+          </nav>
+          <ul class="tag-list">
+            <li><span class="tag tag-solid">Actualités</span></li>
+            <li><span class="tag tag-solid">Musique</span></li>
+            <li><span class="tag tag-solid">Culture</span></li>
+            <li><span class="tag tag-solid">Suisse</span></li>
+          </ul>
+          <h1 class="article-title">Les Urbaines fêtent leur 30 ans</h1>
+          <p class="article-reading">9 min de lecture</p>
+          <div class="article-actions">
+            <a href="#" aria-label="Partager l’article"><icon src="assets/icons/share.svg"></icon></a>
+            <a href="#" aria-label="Enregistrer l’article"><icon src="assets/icons/bookmark.svg"></icon></a>
+          </div>
+          <div class="article-figure">
+            <img class="article-image" src="assets/images/les-urbaines-affiche.jpg?as=webp&width=1200" alt="Affiche colorée de la 30e édition du festival Les Urbaines, du 4 au 6 décembre à Lausanne, Renens et Chavannes" />
+            <p class="article-caption">Affiche 30e édition festival Les Urbaines</p>
+          </div>
+        </div>
+
+        <div class="article-body">
+          <div>
+            <p class="article-lead">Du 4 au 6 décembre 2026, l’agglomération lausannoise devient le théâtre d’une effervescence artistique hors norme. Pour sa 30e édition, le festival Les Urbaines célèbre trois décennies d’exploration culturelle fidèle à son ADN : défricher les formes artistiques émergentes, bousculer les codes et offrir la culture gratuitement au plus grand nombre.</p>
+            <p class="article-meta">Publié le <time>30/11/2026</time></p>
+            <p class="article-meta">Samuel Schellenberg</p>
+          </div>
+
+          <section class="article-section">
+            <h2 class="article-subtitle">Trois décennies au service de l’expérimentation</h2>
+            <p>Depuis trente ans, Les Urbaines s’est imposé comme un laboratoire incontournable de la création contemporaine en Suisse. Loin des circuits commerciaux traditionnels, l’événement met en lumière les langages artistiques « de l’hyper-présent » — ces propositions hybrides qui redéfinissent le paysage culturel actuel. Pour marquer ce cap symbolique, le festival arbore cette année une identité visuelle haute en couleur, troquant ses teintes sombres habituelles pour une esthétique pop et pastel (« candy shop »), reflet d’une édition résolument tournée vers la joie et l’ouverture.</p>
+          </section>
+
+          <section class="article-section">
+            <h2 class="article-subtitle">Un parcours foisonnant entre Lausanne, Renens et Chavannes</h2>
+            <p>Pendant trois jours, plus d’une quarantaine de propositions artistiques investissent une douzaine de lieux emblématiques de l’agglomération, de Lausanne à Renens en passant par Chavannes-près-Renens, sans oublier l’espace public.</p>
+          </section>
+
+          <section class="article-section">
+            <h2 class="article-subtitle">La programmation reflète une approche résolument transversale :</h2>
+            <ul class="article-list">
+              <li>Arts vivants et performances : des créations mêlant théâtre, danse et cinéma investissent des lieux comme le Musée cantonal des Beaux-Arts (MCBA), l’aula du collège de la Planta à Chavannes ou encore l’espace public, notamment sur la place de la Riponne.</li>
+              <li>Nuits électroniques et musiques hybrides : le club Le Romandie accueille des nuits immersives où se croisent premières suisses et européennes, entre hip-hop déconstruit, funk carioca, électro et percussions afro-diasporiques, portées par des artistes venus de New York et d’ailleurs.</li>
+              <li>Arts visuels et ateliers : en parallèle du week-end festif, une exposition collective prend ses quartiers à l’Espace Arlaud du 4 au 13 décembre, accompagnée d’ateliers participatifs permettant au public d’échanger directement avec les artistes.</li>
+            </ul>
+          </section>
+
+          <section class="article-section">
+            <h2 class="article-subtitle">La gratuité comme moteur d’accessibilité</h2>
+            <p>Dans un contexte culturel souvent marqué par la hausse des coûts, Les Urbaines maintient son engagement historique : l’intégralité des performances, concerts, expositions et ateliers est proposée en entrée libre. Cette philosophie permet de lever les barrières financières et d’inviter les curieux comme les passionnés à sortir de leur zone de confort pour découvrir les talents de demain.</p>
+          </section>
+
+          <ul class="article-media">
+            <li><include src="components/card.html" locals='{"variant": "card-media", "image": "les-urbaines-affiche.jpg?as=webp&width=600", "alt": "Affiche colorée de la 30e édition du festival Les Urbaines", "title": "Les_urbaines", "text": "30e édition 4-5-6 décembre 2026"}'></include></li>
+            <li><include src="components/card.html" locals='{"variant": "card-media", "image": "urbaines-prennent-l-air.jpg?as=webp&width=600", "alt": "Des personnes réunies de nuit autour de deux voitures aux phares allumés", "title": "Les_urbaines", "text": "Public Transport at Les Urbaines"}'></include></li>
+          </ul>
+
+          <hr class="divider divider-subtle" />
+
+          <section class="article-related">
+            <h2 class="section-title section-title-small">En lien avec cet article</h2>
+            <ul class="grid grid-2">
+              <li><include src="components/card.html" locals='{"variant": "", "image": "urbaines-prennent-l-air.jpg?as=webp&width=600", "alt": "Des personnes réunies de nuit autour de deux voitures aux phares allumés", "title": "Les Urbaines prennent l’air", "text": "Un entretien avec la codirection du festival à quelques jours du lancement de cette 30e édition, revenant sur les 46 projets…"}'></include></li>
+              <li><include src="components/card.html" locals='{"variant": "", "image": "bonplan-du-rezo.jpg?as=webp&width=600", "alt": "Public assis dans une ancienne halle en béton, face à une scène", "title": "Le BonPlan du Rézo", "text": "Une chronique radio qui présente les temps forts du week-end anniversaire à Lausanne, Renens et Chavannes, en soulignant la…"}'></include></li>
+            </ul>
+          </section>
+
+          <div class="newsletter-banner-list newsletter-banner-brand">
+            <a class="newsletter-banner" href="#">Restez informés des dernières actualités <icon src="assets/icons/arrow-right.svg" class="icon-arrow-right"></icon></a>
+          </div>
+        </div>
+      </article>
+
+      <section class="section">
+        <div class="section-header">
+          <h2 class="section-title section-title-small">D’autres articles</h2>
+          <a class="btn" href="actualites.html">Tout voir</a>
+        </div>
+        <ul class="grid grid-4">
+          <li><include src="components/card.html" locals='{"variant": "card-reduced", "image": "kodai.jpg?as=webp&width=600", "alt": "Portrait de Kodai, souriante, une étole à motifs sur les épaules", "title": "Kodai", "text": "L’Antiquité dans la pop culture japonaise est une exposition temporaire présentée au Musée…"}'></include></li>
+          <li><include src="components/card.html" locals='{"variant": "card-reduced", "image": "les-urbaines-affiche.jpg?as=webp&width=600", "alt": "Affiche colorée de la 30e édition du festival Les Urbaines", "title": "Festival Les Urbaines", "text": "La 30e édition de ce festival consacré aux expérimentations artistiques émergentes se…"}'></include></li>
+          <li><include src="components/card.html" locals='{"variant": "card-reduced", "image": "klodin-erb.jpg?as=webp&width=600", "alt": "Installation de Klodin Erb : des toiles suspendues dans une grange, traversées d’ombres projetées", "title": "Klodin Erb", "text": "L’artiste suisse Klodin Erb présente l’exposition personnelle « Un citron dans la peau », curatée…"}'></include></li>
+          <li><include src="components/card.html" locals='{"variant": "card-reduced", "image": "chaplins-world.jpg?as=webp", "alt": "Affiche de l’exposition Éternel Mucha à Chaplin’s World", "title": "Chaplin’s World", "text": "L’exposition Éternel Mucha met à l’honneur l’Art nouveau jusqu’au 9 mai 2027"}'></include></li>
+        </ul>
+      </section>
+    </main>
+  </block>
+</extends>

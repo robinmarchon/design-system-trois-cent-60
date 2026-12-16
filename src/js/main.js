@@ -63,6 +63,18 @@ document.addEventListener("DOMContentLoaded", function () {
     localStorage.removeItem("search");
   }
 
+  const breadcrumbActualites = document.querySelector(".breadcrumb-actualites");
+
+  if (searchResults) {
+    localStorage.setItem("page", "actualites");
+  } else if (breadcrumbActualites) {
+    if (localStorage.getItem("page") === "actualites") {
+      breadcrumbActualites.classList.remove("hide");
+    }
+  } else {
+    localStorage.setItem("page", "accueil");
+  }
+
   const heroSlider = document.querySelector(".hero-slider");
 
   if (heroSlider) {
