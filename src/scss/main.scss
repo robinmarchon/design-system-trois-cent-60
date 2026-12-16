@@ -1,12 +1,14 @@
-@use "layers";
-@use "tokens";
-@use "base";
-@use "layout";
-@use "modules/button";
-@use "modules/tag";
-@use "modules/divider";
-@use "modules/card";
-@use "modules/newsletter-banner";
-@use "modules/hero";
-@use "modules/styleguide";
-@use "utilities";
+@layer reset, base, layout, components, utilities;
+
+@import "tokens";
+@import "base";
+@import "layout";
+@import "modules/button";
+@import "modules/tag";
+@import "modules/divider";
+@import "modules/card";
+@import "modules/newsletter-banner";
+@import "modules/hero";
+@import "modules/page-header";
+@import "modules/styleguide";
+@import "utilities";

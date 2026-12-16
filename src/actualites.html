@@ -1,0 +1,36 @@
+<extends src="components/base-layout.html" locals='{"title": "Actualités — trois cent 60", "description": "Toute l’actualité culturelle de trois cent 60 : expositions, festivals, musique et art visuel, en Suisse et dans le monde."}'>
+  <block name="content">
+    <main class="container">
+      <div class="page-header">
+        <a class="page-header-back" href="index.html" aria-label="Retour à l’accueil"><icon src="assets/icons/arrow-right.svg"></icon></a>
+        <ul class="tag-list">
+          <li><a class="tag tag-solid" href="#">Actualités</a></li>
+          <li><a class="tag" href="#">Dans le monde</a></li>
+          <li><a class="tag" href="#">Art visuel</a></li>
+          <li><a class="tag" href="#">Musique</a></li>
+          <li><a class="tag" href="#">Culture</a></li>
+          <li><a class="tag" href="#">Suisse</a></li>
+        </ul>
+        <h1 class="page-header-title">Actualités</h1>
+      </div>
+
+      <section class="section">
+        <h2 class="visually-hidden">Tous les articles</h2>
+        <ul class="grid search-results">
+          <li><include src="components/card.html" locals='{"variant": "", "image": "kodai.jpg?as=webp&width=600", "alt": "Portrait de Kodai, souriante, une étole à motifs sur les épaules", "title": "Kodai", "text": "L’Antiquité dans la pop culture japonaise est une exposition temporaire présentée au Musée…"}'></include></li>
+          <li><include src="components/card.html" locals='{"variant": "", "image": "klodin-erb.jpg?as=webp&width=600", "alt": "Installation de Klodin Erb : des toiles suspendues dans une grange, traversées d’ombres projetées", "title": "Klodin Erb", "text": "L’artiste suisse Klodin Erb présente l’exposition personnelle « Un citron dans la peau » à la Ferme-Asile de Sion, sous le…"}'></include></li>
+          <li><include src="components/card.html" locals='{"variant": "", "image": "les-urbaines-affiche.jpg?as=webp&width=600", "alt": "Affiche colorée de la 30e édition du festival Les Urbaines", "title": "Festival Les Urbaines", "text": "Ce rendez-vous incontournable des expérimentations artistiques contemporaines célèbre son 30e anniversaire du 4-6 décembre…"}'></include></li>
+          <li><include src="components/card.html" locals='{"variant": "", "image": "chaplins-world.jpg?as=webp", "alt": "Affiche de l’exposition Éternel Mucha à Chaplin’s World", "title": "Chaplin’s World", "text": "L’exposition Éternel Mucha met à l’honneur l’Art nouveau jusqu’au 9 mai 2027"}'></include></li>
+          <li><include src="components/card.html" locals='{"variant": "", "image": "europa-clipper.jpg?as=webp&width=600", "alt": "La sonde Europa Clipper dans une salle blanche, à côté de sa coiffe", "title": "La mission Europa Clipper", "text": "La sonde Europa Clipper, lancée le 10 octobre 2024, atteindra Jupiter en avril 2030 pour une mission de quatre ans."}'></include></li>
+          <li><include src="components/card.html" locals='{"variant": "", "image": "marche-nature.jpg?as=webp&width=600", "alt": "Une mère et sa fille marchent main dans la main sur un sentier forestier traversé de rayons de soleil", "title": "Les bienfaits de la marche en pleine nature", "text": "La marche en pleine nature ne se limite pas à une simple activité physique."}'></include></li>
+          <li><include src="components/card.html" locals='{"variant": "", "image": "algorithmes-quotidien.jpg?as=webp&width=600", "alt": "Un homme, bras tendus, face à un mur de lumières bleues", "title": "L’impact des algorithmes sur notre quotidien", "text": "Les algorithmes façonnent discrètement notre vie, des recommandations sur les réseaux sociaux aux trajets optimisés…"}'></include></li>
+          <li><include src="components/card.html" locals='{"variant": "", "image": "memphis-art-museum.jpg?as=webp", "alt": "Vue aérienne du nouveau Memphis Art Museum en chantier, au bord du Mississippi", "title": "Inauguration Memphis Art Museum", "text": "Le 6 décembre 2026, le musée de Memphis ouvre les portes de son tout nouveau bâtiment au centre-ville, conçu par le célèbre…"}'></include></li>
+          <li><include src="components/card.html" locals='{"variant": "", "image": "grand-palais-paris.jpg?as=webp&width=600", "alt": "Visiteurs sous la verrière du Grand Palais, entre des stands d’exposition", "title": "Expositions au Grand Palais à Paris", "text": "Le Grand Palais lance sa saison hivernale dès le 2 décembre 2026 avec Le Musée Imaginaire d’Oli, suivi le 9 décembre par…"}'></include></li>
+          <li><include src="components/card.html" locals='{"variant": "", "image": "art-basel-miami-beach.jpg?as=webp&width=600", "alt": "Entrée du Miami Beach Convention Center avec l’enseigne Art Basel", "title": "Art Basel Miami Beach", "text": "Le plus grand rendez-vous du marché de l’art sur le continent américain démarre dès ce 2 décembre 2026 (journées VIP, puis…"}'></include></li>
+          <li><include src="components/card.html" locals='{"variant": "", "image": "urbaines-prennent-l-air.jpg?as=webp&width=600", "alt": "Des personnes réunies de nuit autour de deux voitures aux phares allumés", "title": "Les Urbaines prennent l’air", "text": "Un entretien avec la codirection du festival à quelques jours du lancement de cette 30e édition, revenant sur les 46 projets…"}'></include></li>
+          <li><include src="components/card.html" locals='{"variant": "", "image": "bonplan-du-rezo.jpg?as=webp&width=600", "alt": "Public assis dans une ancienne halle en béton, face à une scène", "title": "Le BonPlan du Rézo", "text": "Une chronique radio qui présente les temps forts du week-end anniversaire à Lausanne, Renens et Chavannes, en soulignant la…"}'></include></li>
+        </ul>
+      </section>
+    </main>
+  </block>
+</extends>

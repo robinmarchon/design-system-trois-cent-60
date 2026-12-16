@@ -16,33 +16,28 @@
       <p>Body — Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
 
       <h2>Button</h2>
-      <a class="btn btn-secondary" href="#">Tout voir</a>
-      <a class="btn btn-secondary btn-large" href="#">Tout voir</a>
+      <a class="btn" href="#">Tout voir</a>
+      <a class="btn btn-large" href="#">Tout voir</a>
       <div class="styleguide-dark">
-        <a class="btn btn-secondary" href="#">Lire l’article</a>
         <a class="btn btn-primary btn-large" href="#">En savoir plus</a>
       </div>
 
       <h2>Tag</h2>
-      <fieldset class="tags">
-        <legend class="visually-hidden">Catégories</legend>
-        <input class="visually-hidden" type="checkbox" name="category" id="tag-actualites" value="Actualités" checked />
-        <label class="tag" for="tag-actualites">Actualités</label>
-        <input class="visually-hidden" type="checkbox" name="category" id="tag-musique" value="Musique" />
-        <label class="tag" for="tag-musique">Musique</label>
-        <input class="visually-hidden" type="checkbox" name="category" id="tag-culture" value="Culture" />
-        <label class="tag" for="tag-culture">Culture</label>
-      </fieldset>
+      <ul class="tag-list">
+        <li><a class="tag tag-solid" href="#">Actualités</a></li>
+        <li><a class="tag" href="#">Musique</a></li>
+        <li><a class="tag" href="#">Culture</a></li>
+      </ul>
 
       <h2>Divider</h2>
       <hr class="divider" />
       <hr class="divider divider-small" />
 
       <h2>ArticleCard</h2>
-      <ul class="grid" role="list">
-        <li><include src="components/card.html" locals='{"variant": "", "image": "kodai.jpg?as=webp&width=600", "width": "600", "height": "450", "alt": "Portrait de Kodai, souriante, une étole à motifs sur les épaules", "title": "Kodai, la relève du textile", "text": "Rencontre avec une créatrice qui réinvente les motifs traditionnels."}'></include></li>
-        <li><include src="components/card.html" locals='{"variant": "card-reduced", "image": "europa-clipper.jpg?as=webp&width=600", "width": "600", "height": "382", "alt": "La sonde Europa Clipper dans une salle blanche, à côté de sa coiffe", "title": "Europa Clipper prête au départ", "text": "La sonde de la NASA s’envole vers une lune de Jupiter."}'></include></li>
-        <li><include src="components/card.html" locals='{"variant": "card-media", "image": "marche-nature.jpg?as=webp&width=600", "width": "600", "height": "899", "alt": "Une mère et sa fille marchent main dans la main sur un sentier forestier traversé de rayons de soleil", "title": "Vidéo : marcher en forêt", "text": "Les bienfaits d’une balade dans la nature."}'></include></li>
+      <ul class="grid">
+        <li><include src="components/card.html" locals='{"variant": "", "image": "kodai.jpg?as=webp&width=600", "alt": "Portrait de Kodai, souriante, une étole à motifs sur les épaules", "title": "Kodai, la relève du textile", "text": "Rencontre avec une créatrice qui réinvente les motifs traditionnels."}'></include></li>
+        <li><include src="components/card.html" locals='{"variant": "card-reduced", "image": "europa-clipper.jpg?as=webp&width=600", "alt": "La sonde Europa Clipper dans une salle blanche, à côté de sa coiffe", "title": "Europa Clipper prête au départ", "text": "La sonde de la NASA s’envole vers une lune de Jupiter."}'></include></li>
+        <li><include src="components/card.html" locals='{"variant": "card-media", "image": "marche-nature.jpg?as=webp&width=600", "alt": "Une mère et sa fille marchent main dans la main sur un sentier forestier traversé de rayons de soleil", "title": "Vidéo : marcher en forêt", "text": "Les bienfaits d’une balade dans la nature."}'></include></li>
       </ul>
     </main>
   </block>

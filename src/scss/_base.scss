@@ -1,21 +1,24 @@
 @layer reset {
-  *,
-  *::before,
-  *::after {
+  * {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
   }
 
   img,
-  svg,
-  video {
+  picture,
+  video,
+  svg {
     display: block;
     max-width: 100%;
-    height: auto;
   }
 
-  [role="list"] {
+  input,
+  button {
+    font: inherit;
+  }
+
+  ul {
     list-style: none;
   }
 }
@@ -35,7 +38,7 @@
 
   :focus-visible {
     outline: 2px solid var(--color-brand);
-    outline-offset: 3px;
+    outline-offset: 2px;
   }
 
   h1,

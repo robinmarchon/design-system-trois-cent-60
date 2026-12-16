@@ -9,66 +9,66 @@
             <img class="hero-image" src="assets/images/les-urbaines-affiche.jpg?as=webp&width=1600" width="1600" height="900" alt="" />
             <h2 class="hero-title">30e édition du festival Les Urbaines</h2>
             <p class="hero-text">Ce rendez-vous incontournable des expérimentations artistiques contemporaines célèbre son 30e anniversaire du 4 au 6 décembre 2026</p>
-            <span class="btn btn-primary btn-large">En savoir plus</span>
+            <span class="btn btn-primary btn-large hero-btn">En savoir plus</span>
           </a>
           <a class="hero-slide" href="#">
             <img class="hero-image" src="assets/images/chaplins-world.jpg?as=webp" width="402" height="497" alt="" loading="lazy" />
             <h2 class="hero-title">Éternel Mucha à Chaplin’s World</h2>
             <p class="hero-text">L’exposition Éternel Mucha met à l’honneur l’Art nouveau jusqu’au 9 mai 2027</p>
-            <span class="btn btn-primary btn-large">En savoir plus</span>
+            <span class="btn btn-primary btn-large hero-btn">En savoir plus</span>
           </a>
           <a class="hero-slide" href="#">
             <img class="hero-image" src="assets/images/memphis-art-museum.jpg?as=webp" width="678" height="452" alt="" loading="lazy" />
             <h2 class="hero-title">Inauguration du Memphis Art Museum</h2>
             <p class="hero-text">Le 6 décembre 2026, le musée de Memphis ouvre les portes de son tout nouveau bâtiment au centre-ville</p>
-            <span class="btn btn-primary btn-large">En savoir plus</span>
+            <span class="btn btn-primary btn-large hero-btn">En savoir plus</span>
           </a>
           <a class="hero-slide" href="#">
             <img class="hero-image" src="assets/images/grand-palais-paris.jpg?as=webp" width="900" height="506" alt="" loading="lazy" />
             <h2 class="hero-title">Saison d’hiver au Grand Palais</h2>
             <p class="hero-text">Le Grand Palais lance sa saison hivernale dès le 2 décembre 2026 avec Le Musée Imaginaire d’Oli</p>
-            <span class="btn btn-primary btn-large">En savoir plus</span>
+            <span class="btn btn-primary btn-large hero-btn">En savoir plus</span>
           </a>
         </div>
-        <button type="button" class="hero-arrow hero-arrow-prev" aria-label="Article précédent"><icon src="assets/icons/chevron-right.svg"></icon></button>
-        <button type="button" class="hero-arrow hero-arrow-next" aria-label="Article suivant"><icon src="assets/icons/chevron-right.svg"></icon></button>
+        <button type="button" class="carousel-prev" aria-label="Article précédent"><icon src="assets/icons/chevron-right.svg"></icon></button>
+        <button type="button" class="carousel-next" aria-label="Article suivant"><icon src="assets/icons/chevron-right.svg"></icon></button>
       </section>
 
       <section class="section container">
         <div class="section-header">
           <h2 class="section-title">Actualités</h2>
-          <a class="btn btn-secondary" href="#">Tout voir</a>
+          <a class="btn" href="actualites.html">Tout voir</a>
         </div>
-        <ul class="grid grid-4" role="list">
-          <li><include src="components/card.html" locals='{"variant": "card-reduced", "image": "kodai.jpg?as=webp&width=600", "width": "600", "height": "450", "alt": "Portrait de Kodai, souriante, une étole à motifs sur les épaules", "title": "Kodai", "text": "L’Antiquité dans la pop culture japonaise est une exposition temporaire présentée au Musée…"}'></include></li>
-          <li><include src="components/card.html" locals='{"variant": "card-reduced", "image": "klodin-erb.jpg?as=webp&width=600", "width": "600", "height": "480", "alt": "Installation de Klodin Erb : des toiles suspendues dans une grange, traversées d’ombres projetées", "title": "Klodin Erb", "text": "L’artiste suisse Klodin Erb présente l’exposition personnelle « Un citron dans la peau », curatée…"}'></include></li>
-          <li><include src="components/card.html" locals='{"variant": "card-reduced", "image": "les-urbaines-affiche.jpg?as=webp&width=600", "width": "600", "height": "338", "alt": "Affiche colorée de la 30e édition du festival Les Urbaines", "title": "Festival Les Urbaines", "text": "La 30e édition de ce festival consacré aux expérimentations artistiques émergentes se…"}'></include></li>
-          <li><include src="components/card.html" locals='{"variant": "card-reduced", "image": "chaplins-world.jpg?as=webp", "width": "402", "height": "497", "alt": "Affiche de l’exposition Éternel Mucha à Chaplin’s World", "title": "Chaplin’s World", "text": "L’exposition Éternel Mucha met à l’honneur l’Art nouveau jusqu’au 9 mai 2027"}'></include></li>
+        <ul class="grid grid-4">
+          <li><include src="components/card.html" locals='{"variant": "card-reduced", "image": "kodai.jpg?as=webp&width=600", "alt": "Portrait de Kodai, souriante, une étole à motifs sur les épaules", "title": "Kodai", "text": "L’Antiquité dans la pop culture japonaise est une exposition temporaire présentée au Musée…"}'></include></li>
+          <li><include src="components/card.html" locals='{"variant": "card-reduced", "image": "klodin-erb.jpg?as=webp&width=600", "alt": "Installation de Klodin Erb : des toiles suspendues dans une grange, traversées d’ombres projetées", "title": "Klodin Erb", "text": "L’artiste suisse Klodin Erb présente l’exposition personnelle « Un citron dans la peau », curatée…"}'></include></li>
+          <li><include src="components/card.html" locals='{"variant": "card-reduced", "image": "les-urbaines-affiche.jpg?as=webp&width=600", "alt": "Affiche colorée de la 30e édition du festival Les Urbaines", "title": "Festival Les Urbaines", "text": "La 30e édition de ce festival consacré aux expérimentations artistiques émergentes se…"}'></include></li>
+          <li><include src="components/card.html" locals='{"variant": "card-reduced", "image": "chaplins-world.jpg?as=webp", "alt": "Affiche de l’exposition Éternel Mucha à Chaplin’s World", "title": "Chaplin’s World", "text": "L’exposition Éternel Mucha met à l’honneur l’Art nouveau jusqu’au 9 mai 2027"}'></include></li>
         </ul>
       </section>
 
       <section class="section container">
         <div class="section-header">
           <h2 class="section-title">Réels</h2>
-          <a class="btn btn-secondary" href="#">Tout voir</a>
+          <a class="btn" href="actualites.html">Tout voir</a>
         </div>
-        <ul class="slider" role="list">
-          <li><include src="components/card.html" locals='{"variant": "card-media", "image": "les-urbaines-affiche.jpg?as=webp&width=600", "width": "600", "height": "338", "alt": "Affiche colorée de la 30e édition du festival Les Urbaines", "title": "Les_urbaines", "text": "30e édition 4-5-6 décembre 2026"}'></include></li>
-          <li><include src="components/card.html" locals='{"variant": "card-media", "image": "urbaines-prennent-l-air.jpg?as=webp&width=600", "width": "600", "height": "350", "alt": "Des personnes réunies de nuit autour de deux voitures aux phares allumés", "title": "Les_urbaines", "text": "Public Transport at Les Urbaines"}'></include></li>
-          <li><include src="components/card.html" locals='{"variant": "card-media", "image": "marche-nature.jpg?as=webp&width=600", "width": "600", "height": "899", "alt": "Une mère et sa fille marchent main dans la main sur un sentier forestier traversé de rayons de soleil", "title": "Trois_cent_60", "text": "Les bienfaits de la marche en pleine nature"}'></include></li>
-          <li><include src="components/card.html" locals='{"variant": "card-media", "image": "algorithmes-quotidien.jpg?as=webp&width=600", "width": "600", "height": "400", "alt": "Un homme, bras tendus, face à un mur de lumières bleues", "title": "Trois_cent_60", "text": "L’impact des algorithmes sur notre quotidien"}'></include></li>
+        <ul class="slider">
+          <li class="slide"><include src="components/card.html" locals='{"variant": "card-media", "image": "les-urbaines-affiche.jpg?as=webp&width=600", "alt": "Affiche colorée de la 30e édition du festival Les Urbaines", "title": "Les_urbaines", "text": "30e édition 4-5-6 décembre 2026"}'></include></li>
+          <li class="slide"><include src="components/card.html" locals='{"variant": "card-media", "image": "urbaines-prennent-l-air.jpg?as=webp&width=600", "alt": "Des personnes réunies de nuit autour de deux voitures aux phares allumés", "title": "Les_urbaines", "text": "Public Transport at Les Urbaines"}'></include></li>
+          <li class="slide"><include src="components/card.html" locals='{"variant": "card-media", "image": "marche-nature.jpg?as=webp&width=600", "alt": "Une mère et sa fille marchent main dans la main sur un sentier forestier traversé de rayons de soleil", "title": "Trois_cent_60", "text": "Les bienfaits de la marche en pleine nature"}'></include></li>
+          <li class="slide"><include src="components/card.html" locals='{"variant": "card-media", "image": "algorithmes-quotidien.jpg?as=webp&width=600", "alt": "Un homme, bras tendus, face à un mur de lumières bleues", "title": "Trois_cent_60", "text": "L’impact des algorithmes sur notre quotidien"}'></include></li>
         </ul>
       </section>
 
       <section class="section container">
         <div class="section-header">
           <h2 class="section-title">Around the world</h2>
-          <a class="btn btn-secondary" href="#">Tout voir</a>
+          <a class="btn" href="actualites.html">Tout voir</a>
         </div>
-        <ul class="grid" role="list">
-          <li><include src="components/card.html" locals='{"variant": "", "image": "memphis-art-museum.jpg?as=webp", "width": "678", "height": "452", "alt": "Vue aérienne du nouveau Memphis Art Museum en chantier, au bord du Mississippi", "title": "Inauguration Memphis Art Museum", "text": "Le 6 décembre 2026, le musée de Memphis ouvre les portes de son tout nouveau bâtiment au centre-ville, conçu par le célèbre…"}'></include></li>
-          <li><include src="components/card.html" locals='{"variant": "", "image": "grand-palais-paris.jpg?as=webp&width=600", "width": "600", "height": "337", "alt": "Visiteurs sous la verrière du Grand Palais, entre des stands d’exposition", "title": "Expositions au Grand Palais à Paris", "text": "Le Grand Palais lance sa saison hivernale dès le 2 décembre 2026 avec Le Musée Imaginaire d’Oli, suivi le 9 décembre par…"}'></include></li>
-          <li><include src="components/card.html" locals='{"variant": "", "image": "art-basel-miami-beach.jpg?as=webp&width=600", "width": "600", "height": "400", "alt": "Entrée du Miami Beach Convention Center avec l’enseigne Art Basel", "title": "Art Basel Miami Beach", "text": "Le plus grand rendez-vous du marché de l’art sur le continent américain démarre dès ce 2 décembre 2026 (journées VIP, puis…"}'></include></li>
+        <ul class="grid">
+          <li><include src="components/card.html" locals='{"variant": "", "image": "memphis-art-museum.jpg?as=webp", "alt": "Vue aérienne du nouveau Memphis Art Museum en chantier, au bord du Mississippi", "title": "Inauguration Memphis Art Museum", "text": "Le 6 décembre 2026, le musée de Memphis ouvre les portes de son tout nouveau bâtiment au centre-ville, conçu par le célèbre…"}'></include></li>
+          <li><include src="components/card.html" locals='{"variant": "", "image": "grand-palais-paris.jpg?as=webp&width=600", "alt": "Visiteurs sous la verrière du Grand Palais, entre des stands d’exposition", "title": "Expositions au Grand Palais à Paris", "text": "Le Grand Palais lance sa saison hivernale dès le 2 décembre 2026 avec Le Musée Imaginaire d’Oli, suivi le 9 décembre par…"}'></include></li>
+          <li><include src="components/card.html" locals='{"variant": "", "image": "art-basel-miami-beach.jpg?as=webp&width=600", "alt": "Entrée du Miami Beach Convention Center avec l’enseigne Art Basel", "title": "Art Basel Miami Beach", "text": "Le plus grand rendez-vous du marché de l’art sur le continent américain démarre dès ce 2 décembre 2026 (journées VIP, puis…"}'></include></li>
         </ul>
       </section>
     </main>

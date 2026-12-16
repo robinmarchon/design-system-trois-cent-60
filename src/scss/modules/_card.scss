@@ -2,11 +2,11 @@
   .card {
     display: flex;
     flex-direction: column;
-    gap: 0.625rem;
-    padding: 0.625rem;
+    gap: 0.5rem;
+    padding: 0.5rem;
     border: 1px solid var(--color-border);
     text-decoration: none;
-    transition: background-color 0.2s, color 0.2s;
+    transition: all 0.3s;
 
     &:hover {
       background-color: var(--color-brand);
@@ -16,25 +16,18 @@
 
   .card-image {
     width: 100%;
-    aspect-ratio: 16 / 9;
+    aspect-ratio: 16/9;
     object-fit: cover;
     object-position: top;
-    filter: grayscale(1);
+    filter: grayscale(100%);
   }
 
   .card-reduced .card-image {
-    aspect-ratio: 8 / 5;
+    aspect-ratio: 8/5;
   }
 
   .card-media .card-image {
-    aspect-ratio: 3 / 5;
-  }
-
-  .card-media .card-title,
-  .card-media .card-text {
-    overflow: hidden;
-    white-space: nowrap;
-    text-overflow: ellipsis;
+    aspect-ratio: 3/5;
   }
 
   .card-title {
@@ -42,10 +35,10 @@
     line-height: 1.25;
     color: var(--color-brand);
     text-transform: none;
+  }
 
-    .card:hover & {
-      color: inherit;
-    }
+  .card:hover .card-title {
+    color: inherit;
   }
 
   .card-text {

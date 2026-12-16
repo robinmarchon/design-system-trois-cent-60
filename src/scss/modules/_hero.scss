@@ -1,11 +1,9 @@
-@use "../tokens" as *;
-
 @layer components {
   .hero {
     position: relative;
     max-width: 90rem;
-    margin: 2.8125rem auto 0;
-    padding: 0 var(--container-padding);
+    margin: 3rem auto 0;
+    padding: 0 var(--padding-container);
   }
 
   .hero-slider {
@@ -17,23 +15,24 @@
 
   .hero-slide {
     position: relative;
-    isolation: isolate;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: flex-start;
     gap: 1.25rem;
     width: 100%;
-    min-height: 37.75rem;
+    min-height: 38rem;
     flex-shrink: 0;
     padding: 0 12%;
     overflow: hidden;
     color: var(--color-text-inverse);
     text-decoration: none;
-    scroll-snap-align: start;
+    scroll-snap-align: center;
+  }
 
-    @media (min-width: $desktop) {
-      min-height: 48.4375rem;
+  @media (min-width: 1200px) {
+    .hero-slide {
+      min-height: 48.5rem;
     }
   }
 
@@ -41,12 +40,17 @@
     position: absolute;
     top: 0;
     left: 0;
-    z-index: -1;
     width: 100%;
     height: 100%;
     object-fit: cover;
-    filter: grayscale(1) brightness(0.45) blur(6px);
+    filter: grayscale(100%) brightness(0.45) blur(6px);
     transform: scale(1.05);
+  }
+
+  .hero-title,
+  .hero-text,
+  .hero-btn {
+    position: relative;
   }
 
   .hero-title {
@@ -56,33 +60,36 @@
 
   .hero-text {
     max-width: 33.5rem;
-    margin-bottom: 0.625rem;
+    margin-bottom: 0.5rem;
   }
 
-  .hero-arrow {
+  .carousel-prev,
+  .carousel-next {
     position: absolute;
-    top: 50%;
+    top: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
     padding: 0.5rem;
     border: 0;
-    background: none;
+    background: transparent;
     color: var(--color-text-inverse);
     cursor: pointer;
-    transform: translateY(-50%);
 
     svg {
       width: 1.25rem;
     }
   }
 
-  .hero-arrow-prev {
-    left: var(--container-padding);
+  .carousel-prev {
+    left: var(--padding-container);
 
     svg {
-      transform: scaleX(-1);
+      transform: rotate(180deg);
     }
   }
 
-  .hero-arrow-next {
-    right: var(--container-padding);
+  .carousel-next {
+    right: var(--padding-container);
   }
 }

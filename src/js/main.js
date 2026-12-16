@@ -26,28 +26,54 @@ document.addEventListener("DOMContentLoaded", function () {
   searchToggle.addEventListener("click", toggleSearch);
 
   document.addEventListener("keydown", function (event) {
-    if (event.key === "Escape" && burger.getAttribute("aria-expanded") === "true") {
+    const isMenuOpen = burger.getAttribute("aria-expanded") === "true";
+    const isSearchOpen = searchToggle.getAttribute("aria-expanded") === "true";
+
+    if (event.key === "Escape" && isMenuOpen) {
       toggleMenu();
       burger.focus();
     }
 
-    if (event.key === "Escape" && searchToggle.getAttribute("aria-expanded") === "true") {
+    if (event.key === "Escape" && isSearchOpen) {
       toggleSearch();
       searchToggle.focus();
     }
   });
 
+  const searchForm = document.querySelector(".search-form");
+  const searchInput = document.querySelector(".search-input");
+
+  searchForm.addEventListener("submit", function () {
+    localStorage.setItem("search", searchInput.value);
+  });
+
+  const searchResults = document.querySelector(".search-results");
+  const savedSearch = localStorage.getItem("search");
+
+  if (searchResults && savedSearch) {
+    const cards = searchResults.querySelectorAll("li");
+
+    cards.forEach(function (card) {
+      if (!card.textContent.toLowerCase().includes(savedSearch.toLowerCase())) {
+        card.classList.add("hide");
+      }
+    });
+
+    document.querySelector(".page-header-title").textContent = "Résultats pour « " + savedSearch + " »";
+    localStorage.removeItem("search");
+  }
+
   const heroSlider = document.querySelector(".hero-slider");
 
   if (heroSlider) {
-    const heroArrowPrev = document.querySelector(".hero-arrow-prev");
-    const heroArrowNext = document.querySelector(".hero-arrow-next");
+    const carouselPrev = document.querySelector(".carousel-prev");
+    const carouselNext = document.querySelector(".carousel-next");
 
-    heroArrowPrev.addEventListener("click", function () {
+    carouselPrev.addEventListener("click", function () {
       heroSlider.scrollLeft = heroSlider.scrollLeft - heroSlider.clientWidth;
     });
 
-    heroArrowNext.addEventListener("click", function () {
+    carouselNext.addEventListener("click", function () {
       heroSlider.scrollLeft = heroSlider.scrollLeft + heroSlider.clientWidth;
     });
   }
